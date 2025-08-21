@@ -2,7 +2,7 @@ import os
 import requests
 
 def analyze_file_with_gpt(audio, prompt, 
-                                api_key="1691756e93b5488a9d15d3454dc483a4",
+                                api_key="1",
                                 endpoint="https://testtimesassist1.openai.azure.com",
                                 deployment="gpt-4.1-mini",
                                 api_version="2025-01-01-preview"):
@@ -39,3 +39,4 @@ def analyze_file_with_gpt(audio, prompt,
 # Usage example:
 # result = analyze_file_with_azure_gpt("High_1_hin.txt", "Summarize this conversation")
 # print(result)
+
